@@ -6,3 +6,6 @@ When the second last player enter this trigger the game ends and the last player
 
 ## Collect
 The player with most collected items win, game ends when all collectables has been collected.
+
+## Timed [WIP]
+The player that is in the zone the longest win.
